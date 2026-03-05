@@ -24,7 +24,7 @@ const I18nContext = createContext<I18nContextValue | null>(null);
 const translations: Record<Lang, Translations> = { es, en };
 
 export function I18nProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>("es");
+  const [lang, setLang] = useState<Lang>("en");
 
   const toggleLang = useCallback(() => {
     setLang((prev) => (prev === "es" ? "en" : "es"));
