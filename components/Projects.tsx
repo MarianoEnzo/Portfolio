@@ -85,8 +85,9 @@ export default function Projects() {
         <div className="mt-8 grid gap-6 sm:grid-cols-2">
           {[
             {
-              data: t.projects.project2,
-              tech: ["Next.js", "NestJs", "Tailwind CSS", "Prisma", "AWS"],
+              data: t.projects.mindindex,
+              link: "https://mindindex.mequiroga.com/",
+              tech: ["React", "NestJS", "PostgreSQL", "OpenAI SDK", "Anthropic SDK", "Docker", "AWS"],
             },
           ].map((project, i) => (
             <motion.div
@@ -114,22 +115,13 @@ export default function Projects() {
               </div>
               <div className="mt-6 flex gap-3">
                 <a
-                  href="#"
+                  href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-1.5 text-sm font-medium text-[#00D4FF] transition-colors hover:text-[#E8ECF1]"
                 >
                   <ExternalLink size={14} />
                   {t.projects.view_project}
-                </a>
-                <a
-                  href="#"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-1.5 text-sm font-medium text-[#8A94A6] transition-colors hover:text-[#E8ECF1]"
-                >
-                  <Github size={14} />
-                  {t.projects.github}
                 </a>
               </div>
             </motion.div>

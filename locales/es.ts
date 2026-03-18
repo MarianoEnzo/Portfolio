@@ -17,15 +17,13 @@ export const es = {
       "Especializado en Diseño y construccion arquitecturas web de alto rendimiento, priorizando escalabilidad, mantenibilidad y decisiones técnicas sólidas.",
     cta_projects: "Ver proyectos",
     cta_cv: "Descargar CV",
-    cta_cv_link:"/cv/CV_Quiroga_Fullstack_ES.pdf"
+    cta_cv_link:"/cv/cv_quiroga_es.pdf"
   },
   about: {
     title: "Sobre mí",
     text: "Soy Mariano, desarrollador fullstack orientado a resolver problemas complejos a escala. Me muevo con comodidad entre el frontend y el backend, diseñando sistemas que crecen sin romperse. Trabajo con el ecosistema JavaScript/TypeScript end-to-end — React, Next.js, Angular en el cliente; Node.js, NestJS, Express y AdonisJS en el servidor. Basado en Argentina, colaboro con equipos remotos exigentes",
     highlights: [
-      { icon: "globe", label: "Abierto a remoto" },
-      { icon: "zap", label: "Aprendizaje rápido" },
-      { icon: "wrench", label: "Mentalidad de producto" },
+      { icon: "globe", label: "Abierto a remoto e híbrido" },
     ],
   },
   projects: {
@@ -38,10 +36,10 @@ export const es = {
       description:
         "Ecommerce fullstack con autenticación, carrito de compras, panel de administración y pasarela de pagos. Construido con React en el frontend y NestJS en el backend, con base de datos PostgreSQL.",
     },
-    project2: {
-      name: "Gimnasios Saas",
+    mindindex: {
+      name: "MindIndex",
       description:
-        "En progreso",
+        "Sistema RAG construido desde cero sin librerías externas. Implementa búsqueda semántica e indexación de documentos usando React, NestJS, PostgreSQL y los SDKs de OpenAI y Anthropic. Desplegado con Docker en AWS.",
     }
   },
   skills: {
